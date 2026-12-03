@@ -37,5 +37,12 @@ const places = [
     lng: 139.7707,
     category: "Food",
     description: "Famous Tokyo food market with fresh seafood stalls."
+  },
+  {
+    name: "State Senior High School 3 South Tangerang",
+    lat: -6.3274,
+    lng: 106.7107,
+    category: "School",
+    description: "The school you go to."
   }
 ];
